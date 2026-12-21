@@ -1,8 +1,8 @@
 {
   "name": "arcanos-theme",
   "displayName": "Arcanos Theme",
-  "description": "Temas de color inspirados en los Arcanos Mayores del tarot: Arcanos, La Luna, La Estrella, El Ermitaño, El Sol y La Emperatriz.",
-  "version": "1.0.1",
+  "description": "Temas de color inspirados en los Arcanos Mayores del tarot: Arcanos, Arcanos Claro, La Luna, La Estrella, El Ermitaño, El Sol y La Emperatriz.",
+  "version": "1.1.0",
   "publisher": "el-ermitanho",
   "author": {
     "name": "el-ermitanho"
@@ -44,6 +44,11 @@
         "label": "Arcanos",
         "uiTheme": "vs-dark",
         "path": "./themes/arcanos-color-theme.json"
+      },
+      {
+        "label": "Arcanos Claro",
+        "uiTheme": "vs",
+        "path": "./themes/arcanos-claro-color-theme.json"
       },
       {
         "label": "Arcanos · XVIII La Luna",

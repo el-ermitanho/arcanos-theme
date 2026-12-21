@@ -4,13 +4,14 @@
 
 Temas de color para **VS Code**, **Kiro** y otros editores compatibles, inspirados en los **Arcanos Mayores** del tarot. Cada carta tiene su paleta; todas parten del duotono del mazo: azul noche `#1f2a5c` y durazno `#f4a582`.
 
-*Color themes for VS Code and Kiro inspired by the tarot's Major Arcana — four dark and two light variants, contrast-checked.*
+*Color themes for VS Code and Kiro inspired by the tarot's Major Arcana — four dark and three light variants, contrast-checked.*
 
 ## Las cartas
 
 | Tema | Tipo | Idea |
 |---|---|---|
 | **Arcanos** | oscuro | El duotono del mazo: azul noche y durazno. |
+| **Arcanos Claro** | claro | El mismo duotono de día: papel cálido, tinta noche y durazno oscurecido. |
 | **XVIII · La Luna** | oscuro | Noche profunda y luz de plata: los ciclos. |
 | **XVII · La Estrella** | oscuro | Agua clara bajo una estrella dorada. |
 | **IX · El Ermitaño** | oscuro, suave | Penumbra cálida y la luz del farol: contraste suave para largas horas. |
@@ -19,6 +20,9 @@ Temas de color para **VS Code**, **Kiro** y otros editores compatibles, inspirad
 
 ### Arcanos
 ![Arcanos](https://raw.githubusercontent.com/el-ermitanho/arcanos-theme/main/images/arcanos.png)
+
+### Arcanos Claro
+![Arcanos Claro](https://raw.githubusercontent.com/el-ermitanho/arcanos-theme/main/images/arcanos-claro.png)
 
 ### XVIII · La Luna
 ![La Luna](https://raw.githubusercontent.com/el-ermitanho/arcanos-theme/main/images/la-luna.png)
@@ -42,6 +46,15 @@ Temas de color para **VS Code**, **Kiro** y otros editores compatibles, inspirad
 - **Archivo `.vsix`**: descárgalo de [Releases](https://github.com/el-ermitanho/arcanos-theme/releases) y en el editor: `Ctrl+Shift+P` → *Extensions: Install from VSIX…*.
 
 Luego elige la carta: `Ctrl+K` `Ctrl+T` → **Arcanos · …**
+
+### Fuente recomendada
+
+Los temas están pensados para **[JetBrains Mono](https://www.jetbrains.com/lp/mono/)** (gratuita, con ligaduras), la misma fuente de código de Arcanos UI. Instálala y en `settings.json`:
+
+```json
+"editor.fontFamily": "'JetBrains Mono', Consolas, monospace",
+"editor.fontLigatures": true
+```
 
 ## Legibilidad
 
