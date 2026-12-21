@@ -55,7 +55,7 @@ function tema(p) {
     "editorLineNumber.foreground": alfa(p.tenue, 0.55),
     "editorLineNumber.activeForeground": p.acento,
     "editorCursor.foreground": p.acento,
-    "editor.selectionBackground": alfa(p.acento, oscuro ? 0.28 : 0.25),
+    "editor.selectionBackground": alfa(p.acento, oscuro ? 0.22 : 0.25),
     "editor.inactiveSelectionBackground": alfa(p.acento, 0.14),
     "editor.selectionHighlightBackground": alfa(p.acento, 0.16),
     "editor.wordHighlightBackground": alfa(s.tipo, 0.16),
@@ -105,7 +105,7 @@ function tema(p) {
     "tab.hoverBackground": p.panel,
     // barras
     "activityBar.background": p.lateral,
-    "activityBar.foreground": p.acento,
+    "activityBar.foreground": p.tenue,
     "activityBar.inactiveForeground": alfa(p.tenue, 0.75),
     "activityBar.activeBorder": p.acento,
     "activityBarBadge.background": p.acento,
@@ -125,7 +125,7 @@ function tema(p) {
     "statusBar.background": p.lateral,
     "statusBar.foreground": p.tenue,
     "statusBar.border": p.borde,
-    "statusBar.debuggingBackground": p.acento,
+    "statusBar.debuggingBackground": p.error ?? error,
     "statusBar.debuggingForeground": p.acentoTexto,
     "statusBar.noFolderBackground": p.lateral,
     "statusBarItem.remoteBackground": p.acento,
@@ -251,7 +251,7 @@ function tema(p) {
     "macro": s.constante,
   };
 
-  const nombre = p.numero ? `Arcanos · ${p.numero} ${p.nombre}` : "Arcanos";
+  const nombre = p.numero ? `Arcanos · ${p.numero} ${p.nombre}` : p.nombre;
   return { $schema: "vscode://schemas/color-theme", name: nombre, type: p.tipo, semanticHighlighting: true, colors, tokenColors, semanticTokenColors };
 }
 
